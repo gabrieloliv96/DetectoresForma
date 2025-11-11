@@ -1,0 +1,3 @@
+* As duas classe que ficaram melhor separadas foram 4(boneco) e 8(arraia).
+
+*As duas classe que tiveram mais proximidades de agrupamento foram classe 1(peixes) e 9(chave de rosca), e classe 2(coelho) e 6(vaso).
